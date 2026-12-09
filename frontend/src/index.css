@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #070b14;
+  --color-navy-900: #0b1120;
+  --color-charcoal-900: #111827;
+  --color-charcoal-800: #1e293b;
+  --color-accent-violet: #7c3aed;
+  --color-accent-blue: #3b82f6;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #070b14;
+    color: #f1f5f9;
+  }
+
+  html.light body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+/* Clean Light Mode surface & typography adaptation across SaaS layout */
+html.light .bg-\[\#070b14\],
+html.light .bg-\[\#070b14\]\/90,
+html.light .bg-\[\#070b14\]\/85 {
+  background-color: #f8fafc !important;
+}
+
+html.light .bg-\[\#0b1120\],
+html.light .bg-\[\#0b1120\]\/90 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-\[\#0f172a\],
+html.light .bg-\[\#0f172a\]\/70,
+html.light .bg-\[\#0f172a\]\/80,
+html.light .bg-\[\#111827\],
+html.light .bg-\[\#111827\]\/70,
+html.light .bg-slate-900,
+html.light .bg-slate-900\/70,
+html.light .bg-slate-900\/80 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .from-\[\#0f172a\],
+html.light .via-\[\#0b1120\],
+html.light .to-\[\#111827\] {
+  --tw-gradient-from: #eef2ff !important;
+  --tw-gradient-via: #ffffff !important;
+  --tw-gradient-to: #f8fafc !important;
+}
+
+html.light .border-slate-800,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/90,
+html.light .border-slate-700,
+html.light .border-slate-700\/80 {
+  border-color: #cbd5e1 !important;
+}
+
+html.light .divide-slate-800\/80 > :not(:last-child) {
+  border-color: #e2e8f0 !important;
+}
+
+html.light .text-white:not(.bg-gradient-to-r *):not(.bg-gradient-to-br *):not([class*="bg-violet-600"]):not([class*="bg-rose-600"]):not([class*="bg-emerald-600"]) {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-400,
+html.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light input,
+html.light textarea,
+html.light select {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
